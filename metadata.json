@@ -1,0 +1,6 @@
+{
+  "name": "Maybelline New York",
+  "description": "Editorial beauty storefront and interactive shade studio for Maybelline New York.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
